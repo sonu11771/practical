@@ -1,0 +1,434 @@
+MCA CLOUD COMPUTING PRACTICALS IMPORTANT COMMANDS + QUESTION-WISE VIVA
+REVISION Based on: Ankosh 57222004495(1).pdf (78 pages)
+
+============================================================ Q1. INSTALL
+VMWARE WORKSTATION AND INSTALL LINUX / WINDOWS VM
+============================================================
+
+Commands: - No Linux terminal commands are given for this practical. -
+Download VMware Workstation for the host operating system
+(Windows/Linux). - Download the required Linux or Windows ISO. -
+VMware > Create a New Virtual Machine > select ISO > allocate
+RAM/CPU/disk > Finish > Power on. - Follow the OS installation wizard. -
+VMware Tools may be installed for better integration.
+
+Important viva questions: Q. What is VMware Workstation? A. VMware
+Workstation is virtualization software used to create and run virtual
+machines on a computer.
+
+Q. What is a virtual machine (VM)? A. A VM is a software-based computer
+that runs its own operating system using virtualized hardware.
+
+Q. What is an ISO file? A. An ISO file is a disk-image file commonly
+used to install an operating system.
+
+Q. What is the host OS? A. The operating system installed directly on
+the physical computer.
+
+Q. What is the guest OS? A. The operating system installed inside a
+virtual machine.
+
+Q. Why install VMware Tools? A. To improve integration between the host
+and guest, such as display and mouse handling.
+
+============================================================ Q2. INSTALL
+VIRTUALBOX AND CREATE A KALI LINUX VM
+============================================================
+
+GUI steps: 1. Download VirtualBox from https://www.virtualbox.org/ 2.
+Install VirtualBox using the setup wizard. 3. Download Kali Linux ISO.
+4. Open VirtualBox Manager > New. 5. Enter VM name and select the Kali
+ISO. 6. Choose memory, processors and virtual disk. 7. Finish, start the
+VM and choose Graphical Install. 8. Follow language, location, keyboard,
+username, password and disk-partition prompts. 9. Install GRUB boot
+loader and complete installation.
+
+Commands: - The PDF does not provide terminal commands for VirtualBox
+installation or Kali setup.
+
+Important viva questions: Q. What is VirtualBox? A. VirtualBox is
+virtualization software used to run multiple operating systems as
+virtual machines.
+
+Q. What is Kali Linux? A. Kali Linux is a Linux distribution used mainly
+for cybersecurity and penetration-testing education.
+
+Q. What is a hypervisor? A. A hypervisor is software that creates and
+manages virtual machines.
+
+Q. What is the purpose of RAM allocation? A. It decides how much host
+memory is available to the virtual machine while it runs.
+
+Q. What is GRUB? A. GRUB is a boot loader that helps load the operating
+system.
+
+============================================================ Q3. INSTALL
+HYPER-V AND CREATE LINUX / WINDOWS VM
+============================================================
+
+GUI steps: 1. Search “Turn Windows features on or off”. 2. Tick Hyper-V.
+3. Click OK and follow the prompts. 4. Open Hyper-V Manager and create a
+new VM. 5. Configure memory, processors, networking and virtual disk. 6.
+Attach the OS ISO and start the VM. 7. Follow the Linux/Windows
+installation wizard.
+
+Commands: - The PDF describes this practical using Windows GUI steps; it
+does not provide terminal commands.
+
+Important viva questions: Q. What is Hyper-V? A. Hyper-V is Microsoft’s
+virtualization platform for creating and running virtual machines.
+
+Q. Where do we enable Hyper-V? A. In Windows Features: “Turn Windows
+features on or off”.
+
+Q. What is a virtual switch? A. It provides network connectivity to
+virtual machines.
+
+Q. Name three virtualization platforms in this assignment. A. VMware
+Workstation, Oracle VirtualBox and Microsoft Hyper-V.
+
+============================================================ Q4. INSTALL
+GCC C COMPILER IN UBUNTU VM AND RUN A PROGRAM
+============================================================
+
+IMPORTANT COMMANDS (learn in this order):
+
+1.  Update package list: sudo apt-get update
+
+2.  Install GCC: sudo apt-get install gcc
+
+3.  Create a folder: mkdir CProgramming
+
+4.  Go to the folder: cd CProgramming
+
+5.  Create/open C file: nano first.c
+
+6.  Save in nano: Ctrl + O, Enter Exit nano: Ctrl + X
+
+7.  Compile: gcc first.c -o first
+
+8.  Run: ./first
+
+Sample C program to type in first.c: #include <stdio.h> int main() {
+printf(“Hello World”); return 0; }
+
+Important viva questions: Q. What is GCC? A. GCC stands for GNU Compiler
+Collection. It compiles C and other supported programming languages.
+
+Q. What does sudo mean? A. It runs a command with administrator
+privileges.
+
+Q. What does apt-get update do? A. It refreshes the package lists from
+configured software repositories.
+
+Q. What does apt-get install gcc do? A. It installs the GCC compiler
+package.
+
+Q. What does mkdir do? A. It creates a directory (folder).
+
+Q. What does cd do? A. It changes the current directory.
+
+Q. What does nano do? A. It opens a terminal-based text editor.
+
+Q. What does gcc first.c -o first do? A. It compiles first.c and creates
+an executable named first.
+
+Q. Why do we use ./first? A. It runs the executable named first from the
+current directory.
+
+============================================================ Q5. TEST
+PING BETWEEN GUEST OS AND HOST OS
+============================================================
+
+Commands: 1. Show IP configuration: ip addr
+
+2.  Test connectivity (replace the address with the actual other
+    machine’s IP): ping
+
+3.  Stop continuous ping: Ctrl + C
+
+Windows host alternative: ipconfig
+
+Example: ping 192.168.1.10
+
+Important: - Find the actual host/guest IP addresses first. - Both
+systems must have suitable network connectivity. - A firewall may block
+ping (ICMP). - Do not copy the example IP blindly; use the IP shown on
+your own system.
+
+Important viva questions: Q. What is ping? A. Ping checks whether
+another device can be reached over an IP network and measures response
+time.
+
+Q. What is IP address? A. An IP address is a logical address used to
+identify a device on an IP network.
+
+Q. What is the purpose of ip addr? A. It displays network interfaces and
+their IP addresses in Linux.
+
+Q. What is the Windows command to view IP configuration? A. ipconfig.
+
+Q. What does Ctrl+C do during ping? A. It stops the running ping
+command.
+
+Q. What if ping fails? A. Check IP addresses, network mode, connectivity
+and firewall settings.
+
+============================================================ Q6. USER
+MANAGEMENT IN MEGACLOUD
+============================================================
+
+The PDF describes this as a GUI task, not a terminal-command
+practical: 1. Create/sign in to a Mega cloud account. 2. Create a folder
+in cloud drive. 3. Open the folder’s three-dot menu. 4. Choose Share
+folder. 5. Choose Add more people. 6. Enter the user’s details and send
+access invitation. 7. Click Done.
+
+Commands: - No terminal commands are given in the PDF.
+
+Important viva questions: Q. What is cloud storage? A. Cloud storage
+stores data on remote servers that can be accessed over the internet.
+
+Q. What is user management? A. It means creating users and controlling
+their access to resources.
+
+Q. What is folder sharing? A. It allows selected users to access a
+folder.
+
+Q. Why are permissions important? A. They control who can view, edit or
+manage shared data.
+
+============================================================ Q7.
+IMPLEMENT INFRASTRUCTURE AS A SERVICE (IaaS) LAMP STACK ON UBUNTU
+============================================================
+
+The PDF calls this a WAMP equivalent on Ubuntu; Ubuntu uses LAMP.
+
+Commands:
+
+1.  Update package list: sudo apt update
+
+2.  Install Apache: sudo apt install apache2
+
+3.  Install MySQL: sudo apt install mysql-server
+
+4.  Install PHP: sudo apt install php
+
+5.  Install phpMyAdmin: sudo apt install phpmyadmin
+
+6.  Restart Apache: sudo systemctl restart apache2
+
+7.  Find the Ubuntu VM IP: ip addr
+
+8.  Open from host browser: http:///phpmyadmin
+
+Important viva questions: Q. What is IaaS? A. Infrastructure as a
+Service provides virtualized computing resources such as servers,
+storage and networking over the internet.
+
+Q. What is LAMP? A. Linux, Apache, MySQL and PHP.
+
+Q. What is Apache? A. Apache is a web server used to serve web pages and
+web applications.
+
+Q. What is MySQL? A. MySQL is a relational database management system.
+
+Q. What is PHP? A. PHP is a server-side scripting language commonly used
+for web development.
+
+Q. What is phpMyAdmin? A. It is a web-based interface for managing MySQL
+databases.
+
+Q. What does systemctl restart apache2 do? A. It restarts the Apache
+service.
+
+============================================================ Q8.
+IMPLEMENT SOFTWARE AS A SERVICE (SaaS) HOST AN HTML PAGE USING APACHE
+============================================================
+
+Commands:
+
+1.  Install Apache: sudo apt update sudo apt install apache2
+
+2.  Create/edit the web page: sudo nano /var/www/html/index.html
+
+3.  Put HTML content in the file, for example: <!DOCTYPE html>
+
+    My Web Page
+
+    Hello from Ubuntu Server
+
+4.  Save: Ctrl + O, Enter Ctrl + X
+
+5.  Start Apache: sudo systemctl start apache2
+
+6.  Enable Apache at boot: sudo systemctl enable apache2
+
+7.  Check VM IP: ip addr
+
+8.  Open in host browser: http://
+
+Important viva questions: Q. What is SaaS? A. Software as a Service
+provides software applications over the internet, usually through a
+browser.
+
+Q. What is the purpose of /var/www/html? A. It is the default Apache
+document-root directory on many Ubuntu installations.
+
+Q. What is index.html? A. It is commonly used as the default home page
+of a website.
+
+Q. What does systemctl start apache2 do? A. It starts the Apache
+service.
+
+Q. What does systemctl enable apache2 do? A. It configures Apache to
+start automatically during system boot.
+
+Q. Difference between IaaS and SaaS? A. IaaS provides infrastructure
+resources; SaaS provides ready-to-use software applications.
+
+============================================================ Q9. CREATE
+RAID 1 IN LINUX VM
+============================================================
+
+CAUTION: RAID setup can erase data on selected disks. Use only extra
+virtual disks created for practice. The PDF uses example partitions
+/dev/sdb1 and /dev/sdc1. Confirm your actual device names first. Do not
+run the create command on your system disk.
+
+1.  Update package list: sudo apt update
+
+2.  Install mdadm: sudo apt install mdadm
+
+3.  Check disks and partitions: lsblk
+
+4.  Create RAID 1 mirror (example devices from the PDF): sudo mdadm
+    –create –verbose /dev/md0 –level=mirror –raid-devices=2 /dev/sdb1
+    /dev/sdc1
+
+5.  Format RAID: sudo mkfs.ext4 /dev/md0
+
+6.  Create mount folder: sudo mkdir /mnt/raid
+
+7.  Mount RAID: sudo mount /dev/md0 /mnt/raid
+
+8.  Check RAID details: sudo mdadm –detail /dev/md0
+
+Important viva questions: Q. What is RAID? A. RAID stands for Redundant
+Array of Independent Disks. It combines multiple disks for performance,
+redundancy or both.
+
+Q. What is RAID 1? A. RAID 1 mirrors the same data onto two disks for
+redundancy.
+
+Q. How many disks are required for RAID 1? A. At least two.
+
+Q. What is mdadm? A. A Linux utility used to create and manage software
+RAID arrays.
+
+Q. What does mkfs.ext4 do? A. It creates an ext4 filesystem on a device.
+
+Q. What is mounting? A. Mounting makes a filesystem accessible at a
+directory in Linux.
+
+Q. What does /dev/md0 represent? A. It is the RAID device created by
+mdadm in this example.
+
+============================================================ Q10. CREATE
+RAID 5 IN LINUX VM
+============================================================
+
+CAUTION: Use three extra virtual disks/partitions created only for
+practice. RAID creation and formatting can destroy existing data. The
+PDF shows /dev/sda, /dev/sdb and /dev/sdc as examples. Verify actual
+device names with lsblk. Never assume these are safe to use on your
+computer.
+
+1.  Update package list: sudo apt update
+
+2.  Install mdadm: sudo apt install mdadm
+
+3.  Check disks: lsblk
+
+4.  Create RAID 5 (PDF example): sudo mdadm –create –verbose /dev/md0
+    –level=5 –raid-devices=3 /dev/sda /dev/sdb /dev/sdc
+
+5.  Format: sudo mkfs.ext4 /dev/md0
+
+6.  Create mount point: sudo mkdir /mnt/raid
+
+7.  Mount: sudo mount /dev/md0 /mnt/raid
+
+8.  Open fstab: sudo nano /etc/fstab
+
+9.  Add this line at the end (as shown in the PDF): /dev/md0 /mnt/raid
+    ext4 defaults 0 2
+
+10. Check RAID: sudo mdadm –detail /dev/md0
+
+Important viva questions: Q. What is RAID 5? A. RAID 5 uses block-level
+striping with distributed parity and requires at least three disks.
+
+Q. Minimum disks for RAID 5? A. Three.
+
+Q. What is parity? A. Parity is calculated information used to
+reconstruct data if one disk fails.
+
+Q. How many disk failures can RAID 5 tolerate? A. One disk failure.
+
+Q. What is /etc/fstab? A. It is a Linux configuration file that defines
+filesystems to be mounted automatically.
+
+Q. Why use mount? A. To make the filesystem accessible through a
+directory.
+
+============================================================ LAST-MINUTE
+COMMAND REVISION
+============================================================
+
+Package update: sudo apt update sudo apt-get update
+
+Install packages: sudo apt install gcc sudo apt install mdadm sudo apt
+install apache2 sudo apt install mysql-server sudo apt install php sudo
+apt install phpmyadmin
+
+Folders and files: mkdir CProgramming cd CProgramming nano first.c sudo
+nano /var/www/html/index.html sudo nano /etc/fstab
+
+C compiler: gcc first.c -o first ./first
+
+Network: ip addr ping ipconfig
+
+Services: sudo systemctl start apache2 sudo systemctl enable apache2
+sudo systemctl restart apache2
+
+RAID: lsblk sudo mdadm –create –verbose /dev/md0 –level=mirror
+–raid-devices=2 /dev/sdb1 /dev/sdc1 sudo mdadm –create –verbose /dev/md0
+–level=5 –raid-devices=3 /dev/sda /dev/sdb /dev/sdc sudo mkfs.ext4
+/dev/md0 sudo mkdir /mnt/raid sudo mount /dev/md0 /mnt/raid sudo mdadm
+–detail /dev/md0
+
+============================================================ IMPORTANT
+DIFFERENCES TO REMEMBER
+============================================================
+
+Host OS = OS on the physical computer. Guest OS = OS inside a virtual
+machine.
+
+VMware / VirtualBox / Hyper-V = virtualization platforms.
+
+GCC = C compiler. Apache = web server. MySQL = relational database. PHP
+= server-side scripting language. phpMyAdmin = web interface for MySQL.
+mdadm = Linux software RAID management tool.
+
+RAID 1 = mirroring; minimum 2 disks. RAID 5 = striping with distributed
+parity; minimum 3 disks; tolerates 1 disk failure.
+
+IaaS = infrastructure resources over the internet. SaaS = ready-to-use
+software over the internet.
+
+NOTE ABOUT THE SOURCE: Q1-Q3 and Q6 are primarily GUI procedures in the
+PDF, so no terminal commands are listed for them. Q4-Q5 and Q7-Q10
+contain the terminal commands above. A few useful safety/verification
+commands (such as lsblk and ip addr) are added to help identify disks
+and IP addresses before running the source commands.

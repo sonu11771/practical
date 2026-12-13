@@ -1,0 +1,636 @@
+Practical 2 — Personal Portfolio
+Question: Design a personal portfolio webpage using HTML5 semantic tags.
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <p>Welcome to my personal website</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I am a student learning web development.</p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Email: example@gmail.com</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026 My Portfolio</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+Ques2..File name: todo.html 
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To-Do List</title>
+
+    <style>
+        body {
+            background: #E8EEF7;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            width: 90%;
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        input {
+            padding: 10px;
+            width: 60%;
+            border: 1px solid #999;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .add {
+            background: #2563EB;
+            color: white;
+        }
+
+        li {
+            background: #E2E8F0;
+            color: #1E293B;
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 5px;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .completed {
+            text-decoration: line-through;
+            color: #15803D;
+        }
+
+        .done {
+            background: #16A34A;
+            color: white;
+        }
+
+        .delete {
+            background: #DC2626;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>My To-Do List</h2>
+
+    <input type="text" id="taskInput" placeholder="Enter your task">
+
+    <button class="add" onclick="addTask()">Add</button>
+
+    <ul id="taskList"></ul>
+
+</div>
+
+<script>
+
+function addTask() {
+
+    let input = document.getElementById("taskInput");
+
+    if (input.value.trim() == "") {
+        alert("Please enter a task");
+        return;
+    }
+
+    let li = document.createElement("li");
+
+    let span = document.createElement("span");
+    span.innerText = input.value;
+
+    let done = document.createElement("button");
+    done.innerText = "Done";
+    done.className = "done";
+
+    done.onclick = function() {
+        span.classList.toggle("completed");
+    };
+
+    let del = document.createElement("button");
+    del.innerText = "Delete";
+    del.className = "delete";
+
+    del.onclick = function() {
+        li.remove();
+    };
+
+    li.appendChild(span);
+    li.appendChild(done);
+    li.appendChild(del);
+
+    document.getElementById("taskList").appendChild(li);
+
+    input.value = "";
+}
+
+</script>
+
+</body>
+</html>
+   
+
+
+
+Practical 4 – React CRUD Application
+Sabse pehle hamara final code dekh lo. Hum isi ko ek-ek line karke samjhenge.
+1. Complete short code – App.js
+
+
+
+import React, {useState} from 'react';
+
+function App() {
+  const [data, setData] = useState([]);
+  const [name, setName] = useState('');
+
+  function add() {
+    if (name.trim() === '') return;
+    setData([...data, name]);
+    setName('');
+  }
+
+  function del(i) {
+    setData(data.filter((v, j) => i !== j));
+  }
+
+  function edit(i) {
+    let n = prompt('Enter new name');
+    if (n && n.trim())
+      setData(data.map((v, j) => i === j ? n : v));
+  }
+
+  return (
+    <div>
+      <h1>Student CRUD</h1>
+      <input value={name} onChange={e => setName(e.target.value)} />
+      <button onClick={add}>Add</button>
+
+      {data.map((v, i) => (
+        <p key={i}>
+          {v}
+          <button onClick={() => edit(i)}>Edit</button>
+          <button onClick={() => del(i)}>Delete</button>
+        </p>
+      ))}
+    </div>
+  );
+}
+
+export default App;
+
+
+
+###########################################################################################################################################################
+
+File name: calculator.html
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+        }
+        .calculator {
+            width: 230px;
+            margin: auto;
+            padding: 15px;
+            background: lightgray;
+            border-radius: 10px;
+        }
+        input {
+            width: 95%;
+            height: 40px;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        button {
+            width: 48px;
+            height: 45px;
+            margin: 3px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Simple Calculator</h2>
+
+<div class="calculator">
+
+<input type="text" id="display" readonly>
+
+<br>
+
+<button onclick="clearDisplay()">AC</button>
+<button onclick="deleteLast()">DEL</button>
+<button onclick="appendValue('/')">/</button>
+<button onclick="appendValue('*')">*</button>
+
+<br>
+
+<button onclick="appendValue('7')">7</button>
+<button onclick="appendValue('8')">8</button>
+<button onclick="appendValue('9')">9</button>
+<button onclick="appendValue('-')">-</button>
+
+<br>
+
+<button onclick="appendValue('4')">4</button>
+<button onclick="appendValue('5')">5</button>
+<button onclick="appendValue('6')">6</button>
+<button onclick="appendValue('+')">+</button>
+
+<br>
+
+<button onclick="appendValue('1')">1</button>
+<button onclick="appendValue('2')">2</button>
+<button onclick="appendValue('3')">3</button>
+<button onclick="calculate()">=</button>
+
+<br>
+
+<button onclick="appendValue('0')">0</button>
+<button onclick="appendValue('.')">.</button>
+
+</div>
+
+<script>
+function appendValue(value) {
+    document.getElementById("display").value += value;
+}
+
+function clearDisplay() {
+    document.getElementById("display").value = "";
+}
+
+function deleteLast() {
+    let d = document.getElementById("display");
+    d.value = d.value.slice(0, -1);
+}
+
+function calculate() {
+    let d = document.getElementById("display");
+
+    try {
+        d.value = eval(d.value);
+    }
+    catch {
+        d.value = "Error";
+    }
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+################################################################################################################################
+
+
+Express.js Routes – Create GET, POST, PUT and DELETE routes
+
+
+
+Project setup
+VS Code open karo aur terminal mein ye commands likho.
+
+Command 1: Folder banao
+mkdir express-practical
+
+
+mkdir = Naya folder banana.
+
+Command 2: Folder mein jao
+cd express-practical
+
+
+Command 3: Node project initialize karo
+npm init -y
+
+
+Isse package.json file banegi. Ye project ki information aur dependencies rakhti hai.
+
+Command 4: Express install karo
+npm install express
+
+
+Express package install ho jayega.
+3. Server.js file banao
+Project folder ke andar server.js naam ki file banao.
+
+Usmein ye code likho.
+4. Complete short code
+#################################################################################
+
+
+const express = require('express');
+const app = express();
+
+app.use(express.json());
+
+let students = [];
+
+app.get('/students', (req, res) => {
+    res.send(students);
+});
+
+app.post('/students', (req, res) => {
+    students.push(req.body);
+    res.send('Student Added');
+});
+
+app.put('/students/:id', (req, res) => {
+    students[req.params.id] = req.body;
+    res.send('Student Updated');
+});
+
+app.delete('/students/:id', (req, res) => {
+    students.splice(req.params.id, 1);
+    res.send('Student Deleted');
+});
+
+app.listen(3000, () => {
+    console.log('Server Started');
+});
+
+
+###############################################################################################################
+
+
+
+6. REST API using Node.js and Express – Build and test API endpoints.
+
+
+
+
+Yaad rakho: GET = Dekho, POST = Jodo, PUT = Badlo, DELETE = Hatao.
+3. Project setup
+VS Code Terminal open karo.
+
+Command 1
+mkdir rest-api
+
+
+Naya folder banega.
+
+Command 2
+cd rest-api
+
+
+Folder ke andar jaoge.
+
+Command 3
+npm init -y
+
+
+package.json file banegi.
+
+Command 4
+npm install express
+
+
+Express install hoga.
+
+Command 5
+
+Project mein server.js naam ki file banao.
+4. Complete simple code
+Is code ko server.js mein likho.
+
+const express = require('express');
+const app = express();
+
+app.use(express.json());
+
+let students = [];
+
+app.get('/students', (req, res) => {
+    res.json(students);
+});
+
+app.post('/students', (req, res) => {
+    students.push(req.body);
+    res.json(students);
+});
+
+app.put('/students/:id', (req, res) => {
+    students[req.params.id] = req.body;
+    res.json(students);
+});
+
+app.delete('/students/:id', (req, res) => {
+    students.splice(req.params.id, 1);
+    res.json(students);
+});
+
+app.listen(3000, () => {
+    console.log('API is running');
+});
+
+
+
+
+############################################################################################################
+
+Ab Practical 7 – MongoDB with Mongoose (CRUD Operations) karte hain.
+
+Isme hum MongoDB database ko Node.js se connect karenge aur student ka data Add, Read, Update, Delete karenge.
+
+VS Code terminal mein ye commands ek-ek karke likho:
+mkdir mongoose-practical
+cd mongoose-practical
+npm init -y
+npm install express mongoose
+
+
+Ab server.js naam ki file banao.
+
+Important: MongoDB database bhi chahiye. Agar MongoDB local install hai, to ensure karo ki MongoDB service running ho. Hum local database mongodb://127.0.0.1:27017/college use karenge.
+3. Complete simple code
+server.js mein ye code likho:
+
+const express = require('express');
+const mongoose = require('mongoose');
+
+const app = express();
+app.use(express.json());
+
+// MongoDB connection
+mongoose.connect('mongodb://127.0.0.1:27017/college')
+.then(() => console.log('MongoDB Connected'))
+.catch(err => console.log(err));
+
+// Student Schema
+const studentSchema = new mongoose.Schema({
+    name: String,
+    age: Number
+});
+
+// Student Model
+const Student = mongoose.model('Student', studentSchema);
+
+// CREATE
+app.post('/add', async (req, res) => {
+    const student = await Student.create(req.body);
+    res.json(student);
+});
+
+// READ
+app.get('/students', async (req, res) => {
+    const students = await Student.find();
+    res.json(students);
+});
+
+// UPDATE
+app.put('/update/:id', async (req, res) => {
+    const student = await Student.findByIdAndUpdate(
+        req.params.id, req.body, { new: true }
+    );
+    res.json(student);
+});
+
+// DELETE
+app.delete('/delete/:id', async (req, res) => {
+    await Student.findByIdAndDelete(req.params.id);
+    res.send('Student Deleted');
+});
+
+app.listen(3000, () => {
+    console.log('Server Started');
+});
+
+
+
+4. Code ko bachche ki tarah samjho
+Line 1–2: Libraries import karna
+
+
+##########################################################################################
+
+
+ Question 9 – React Product List using Props karte hain.
+
+Is practical mein hum seekhenge ki ek React component se doosre component mein data kaise bhejte hain.
+
+
+
+
+npx create-react-app product-app
+cd product-app
+npm start
+
+
+Ab src/App.js open karo aur purana code hata kar ye code likho.
+3. Complete simple code
+
+import React from 'react';
+
+function Product(props) {
+    return (
+        <div>
+            <h2>{props.name}</h2>
+            <p>Price: Rs. {props.price}</p>
+        </div>
+    );
+}
+
+function App() {
+    return (
+        <div>
+            <h1>Product List</h1>
+
+            <Product name="Laptop" price="50000" />
+            <Product name="Mobile" price="20000" />
+            <Product name="Keyboard" price="1000" />
+
+        </div>
+    );
+}
+
+export default App;
+
+
+
+4. Output kaisa dikhega?
+
+
+
+
